@@ -1,4 +1,4 @@
-# Mini-Projeto-Visualiza-o-de-Dados-e-Business-Intelligence-T3-
+# Miniprojeto_Geraldo Martins Barros_Turma 3
 
 Neste mini projeto será realizada uma Análise Exploratória de Dados
 sobre a base de dados Varejo.
