@@ -1,5 +1,5 @@
 # Miniprojeto Base Varejo
-Miniprojeto criado por Geraldo Martins Barros, Turma 3 de análise de dados e BI.
+Miniprojeto criado por Geraldo Martins Barros, Turma 3 de Visualização de Dados e Business Intelligence.
 
 Neste mini projeto será realizada uma Análise Exploratória de Dados
 sobre a base de dados Varejo.
