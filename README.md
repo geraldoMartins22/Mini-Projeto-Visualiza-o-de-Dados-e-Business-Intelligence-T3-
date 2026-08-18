@@ -14,7 +14,7 @@ identificar padrões de comportamento dos clientes e das compras.
 
 - Python
 - Pandas
-- VSCode
+- VSCode / jupyter
 
 ## Base de dados
 
